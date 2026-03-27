@@ -33,7 +33,7 @@
     "@taskly/validators": "workspace:*",
     "better-auth": "1.4.9",
     "convex": "catalog:",
-    "convex-helpers": "0.1.113",
+    "convex-helpers": "0.1.114",
     "react": "catalog:",
     "react-dom": "catalog:",
     "resend": "^4.5.1",
