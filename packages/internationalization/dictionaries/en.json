@@ -1,0 +1,239 @@
+{
+  "signIn": {
+    "login": "Login",
+    "enterEmail": "Enter your email to log in",
+    "email": "Email",
+    "emailPlaceholder": "m@email.com",
+    "password": "Password",
+    "forgotPassword": "Forgot password?",
+    "signUp": "Sign up",
+    "loginWithGoogle": "Log in with Google",
+    "noAccount": "Don't have an account?",
+    "name": "Name",
+    "confirmPassword": "Confirm password",
+    "registerWithGoogle": "Sign up with Google",
+    "twoFactorCode": "Authentication code",
+    "register": "Register",
+    "registerData": "Enter your details to register",
+    "alreadyAccount": "Already have an account?",
+    "errorPassword": "Incorrect password",
+    "changePassword": "Change password",
+    "resetPassword": "Change your password",
+    "resetPasswordData": "Enter your new password",
+    "sendResetEmail": "Send confirmation email",
+    "insertResetEmail": "Enter the email for recovery",
+    "verifyEmailCode": "Verification code",
+    "verifyEmailWithCode": "Enter the verification code sent by email",
+    "verifyEmail": "Verify email",
+    "resetPasswordCode": "Recovery code",
+    "invalidCredentials": "Invalid credentials",
+    "somethingWentWrong": "Something went wrong"
+  },
+  "homePage": {
+    "title": "Welcome to our app",
+    "releaseSoonMessage": "Release coming soon"
+  },
+  "sidebar": {
+    "home": "Home",
+    "profile": "Profile",
+    "logout": "Log out",
+    "billing": "Billing",
+    "settings": "Settings",
+    "toogleNavigationMenu": "Open navigation menu"
+  },
+  "bottomNav": {
+    "settings": "Settings",
+    "home": "Home",
+    "spending": "Spending",
+    "accounts": "Accounts"
+  },
+  "accounts": {
+    "title": "Accounts",
+    "subtitle": "Manage your connected financial accounts",
+    "totalAssets": "Total Assets",
+    "totalLiabilities": "Total Liabilities",
+    "netWorth": "Net Worth",
+    "connectAccount": "Connect Account",
+    "showBalances": "Show Balances",
+    "hideBalances": "Hide Balances",
+    "connected": "Connected",
+    "disconnected": "Disconnected",
+    "balance": "Balance",
+    "lastSync": "Last sync",
+    "never": "Never",
+    "viewTransactions": "View Transactions",
+    "syncAccount": "Sync Account",
+    "editAccount": "Edit Account",
+    "disconnect": "Disconnect",
+    "accountConnectedSuccess": "Account connected successfully",
+    "financialInstitutionNotFound": "Financial institution not found",
+    "unknownError": "Unknown error"
+  },
+  "spending": {
+    "title": "Spending Analysis",
+    "subtitle": "Track your expenses and spending patterns",
+    "totalSpending": "Total Spending",
+    "budgetRemaining": "Budget Remaining",
+    "dailyAverage": "Daily Average",
+    "thisMonth": "This Month",
+    "export": "Export",
+    "monthlyBudgetProgress": "Monthly Budget Progress",
+    "progress": "Progress",
+    "spendingByCategory": "Spending by Category",
+    "topSpendingCategories": "Your top spending categories this month",
+    "recentTransactions": "Recent Transactions",
+    "latestSpendingActivity": "Your latest spending activity",
+    "viewAllTransactions": "View All Transactions",
+    "transactions": "transactions",
+    "ofBudget": "% of budget",
+    "limit": "limit",
+    "pending": "Pending",
+    "basedOnCurrentMonth": "Based on current month",
+    "budgetUsed": "% of budget used",
+    "fromLastMonth": "from last month",
+    "budgetCloseToLimit": "⚠️ You're close to your budget limit",
+    "budgetOnTrack": "⚡ You're on track but watch your spending",
+    "budgetDoing": "✅ You're doing great with your budget"
+  },
+  "home": {
+    "goodMorning": "Good morning",
+    "goodAfternoon": "Good afternoon",
+    "goodEvening": "Good evening",
+    "greeting": "! 👋",
+    "financialOverview": "Here's your financial overview for today",
+    "totalNetWorth": "Total Net Worth",
+    "recentTransactions": "Recent Transactions",
+    "latestFinancialActivity": "Your latest financial activity",
+    "showBalances": "Show Balances",
+    "hideBalances": "Hide Balances"
+  },
+  "common": {
+    "previous": "Previous",
+    "next": "Next",
+    "complete": "Complete",
+    "completed": "Completed",
+    "uploadImage": "Upload an image",
+    "pickDate": "Pick a date",
+    "male": "Male",
+    "female": "Female",
+    "year": "year",
+    "month": "month",
+    "selected": "selected",
+    "loading": "Loading...",
+    "somethingWentWrong": "Something went wrong",
+    "tryAgain": "Try again"
+  },
+  "billing": {
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "manage": "Manage",
+    "subscribe": "Subscribe",
+    "upgrade": "Upgrade",
+    "pricePlans": "Subscription plans",
+    "choosePlan": "Choose the best plan for you."
+  },
+  "settings": {
+    "name": "Name",
+    "namePlaceholder": "e.g., João",
+    "email": "Email",
+    "emailPlaceholder": "e.g., joao@email.com",
+    "TwoFactorEnabled": "Two-factor authentication",
+    "twoFactorDescription": "Enable two-factor authentication to enhance the security of your account",
+    "updateInfo": "Update information",
+    "changePassword": "Change password",
+    "currentPassword": "Current password",
+    "newPassword": "New password",
+    "profileSettings": "Profile settings",
+    "editProfile": "Edit profile",
+    "passwordChanged": "Password changed successfully",
+    "somethingWentWrong": "Something went wrong"
+  },
+  "positions": {
+    "noFavorite": "No favorite positions",
+    "noFavoriteDescription": "You don't have any favorite positions yet. Start exploring and save positions you love!",
+    "noTodo": "No positions to do",
+    "noTodoDescription": "You don't have any positions to do yet. Start exploring and save positions you love!",
+    "noDone": "No positions done",
+    "noDoneDescription": "You don't have any positions done yet. Start exploring and save positions you love!",
+    "discoverPositions": "Discover new positions",
+    "clearFilters": "Clear filters",
+    "randomSort": "Sort randomly",
+    "filters": "Filters",
+    "applyFilters": "Apply filters",
+    "noResultsFound": "No results found",
+    "failedToUpdateFavoritePosition": "Failed to update favorite position",
+    "failedToUpdateTodoPosition": "Failed to update position to do",
+    "failedToUpdateDonePosition": "Failed to update position done",
+    "unauthorizedFavoriteUpdate": "You must be logged in to update a favorite position",
+    "unauthorizedTodoUpdate": "You must be logged in to update a position to do",
+    "unauthorizedDoneUpdate": "You must be logged in to update a position done"
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "introduction": {
+      "title": "Introduction",
+      "content": "Welcome to our app. We respect your privacy and are committed to protecting your personal data. This Privacy Policy explains how we collect, use, and safeguard your information when you use our application.",
+      "ageRestriction": "This application contains adult content and is strictly for users 18 years of age or older. By using this app, you confirm that you are at least 18 years old."
+    },
+    "dataCollection": {
+      "title": "Information We Collect",
+      "content": "We collect several types of information from and about users of our app, including:",
+      "items": {
+        "accountInfo": "Account information: When you register with our app using Google login, we collect information such as your name, email address, and profile picture.",
+        "usage": "Usage data: Information about how you interact with our app, including features you use, content you view, and time spent on the app.",
+        "preferences": "Your preferences and settings within the app.",
+        "device": "Device information: Including device type, operating system, unique device identifiers, and network information."
+      }
+    },
+    "googleLogin": {
+      "title": "Google Login",
+      "content": "Our app uses Google Sign-In for authentication. When you choose to sign in using your Google account, we receive information from Google in accordance with your Google account settings.",
+      "dataAccess": "We only access the information that you have authorized Google to share with us, which typically includes your Google ID, name, and email address."
+    },
+    "dataUse": {
+      "title": "How We Use Your Information",
+      "items": {
+        "service": "To provide, maintain, and improve our services.",
+        "personalization": "To personalize your experience and deliver content relevant to your interests.",
+        "improvement": "To analyze usage patterns and improve our app's functionality.",
+        "communication": "To communicate with you about updates, features, or support requests."
+      }
+    },
+    "dataSharing": {
+      "title": "Sharing Your Information",
+      "content": "We do not sell your personal information. We may share your information in the following circumstances:",
+      "items": {
+        "serviceProviders": "With service providers who perform services on our behalf (such as hosting, analytics, etc.).",
+        "legal": "When required by law or to protect our rights.",
+        "business": "In connection with a business transfer, such as a merger or acquisition."
+      }
+    },
+    "security": {
+      "title": "Data Security",
+      "content": "We implement appropriate security measures to protect your personal information. However, no method of transmission over the internet or electronic storage is 100% secure, and we cannot guarantee absolute security."
+    },
+    "userRights": {
+      "title": "Your Rights",
+      "content": "Depending on your location, you may have certain rights regarding your personal information, including:",
+      "items": {
+        "access": "The right to access the personal information we hold about you.",
+        "correction": "The right to request correction of inaccurate information.",
+        "deletion": "The right to request deletion of your information.",
+        "objection": "The right to object to processing of your information."
+      }
+    },
+    "cookies": {
+      "title": "Cookies and Similar Technologies",
+      "content": "Our app may use cookies and similar tracking technologies to enhance your experience, analyze usage, and assist in our marketing efforts."
+    },
+    "changes": {
+      "title": "Changes to This Privacy Policy",
+      "content": "We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the 'Last Updated' date."
+    },
+    "contact": {
+      "title": "Contact Us",
+      "content": "If you have any questions about this Privacy Policy, please contact us through the support channels provided in the app."
+    },
+    "lastUpdated": "Last Updated: {date}"
+  }
+}

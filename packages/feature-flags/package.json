@@ -1,0 +1,27 @@
+{
+  "name": "@taskly/feature-flags",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "clean": "git clean -xdf .cache .turbo dist node_modules",
+    "typecheck": "tsc --noEmit --emitDeclarationOnly false"
+  },
+  "dependencies": {
+    "@convex-dev/better-auth": "catalog:",
+    "@taskly/backend": "workspace:*",
+    "@t3-oss/env-nextjs": "^0.13.4",
+    "@vercel/toolbar": "^0.2.2",
+    "convex": "catalog:",
+    "flags": "^4.0.1",
+    "next": "catalog:",
+    "react": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@taskly/typescript-config": "workspace:*",
+    "@types/node": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "@taskly/tailwind-config",
+  "version": "0.1.0",
+  "private": true,
+  "exports": {
+    "./web": "./web.ts"
+  },
+  "scripts": {
+    "clean": "git clean -xdf .cache .turbo dist node_modules",
+    "typecheck": "tsc --noEmit --emitDeclarationOnly false"
+  },
+  "dependencies": {
+    "postcss": "^8.4.38",
+    "tailwindcss": "catalog:",
+    "tailwindcss-animate": "^1.0.7"
+  },
+  "devDependencies": {
+    "@taskly/typescript-config": "workspace:*",
+    "typescript": "catalog:"
+  }
+}

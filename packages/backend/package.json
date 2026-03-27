@@ -1,0 +1,51 @@
+{
+  "name": "@taskly/backend",
+  "version": "0.0.0",
+  "private": true,
+  "exports": {
+    "./keys": "./keys.ts",
+    "./convex-client-provider": "./convex-client-provider.tsx",
+    "./convex/_generated/api": "./convex/_generated/api.js",
+    "./convex/_generated/dataModel": "./convex/_generated/dataModel.js",
+    "./auth/server": "./auth/server.ts",
+    "./auth/routes": "./auth/routes.ts",
+    "./auth/client": "./auth/client.ts"
+  },
+  "scripts": {
+    "clean": "git clean -xdf .cache .turbo dist node_modules",
+    "typecheck": "tsc --noEmit --emitDeclarationOnly false",
+    "backend:dev": "convex dev --live-component-sources --typecheck-components",
+    "backend:generate": "convex dev --live-component-sources --typecheck-components --once",
+    "backend:deploy": "convex deploy"
+  },
+  "dependencies": {
+    "@better-auth/stripe": "1.4.9",
+    "@casl/ability": "6.8.0",
+    "@convex-dev/better-auth": "catalog:",
+    "@convex-dev/resend": "0.2.3",
+    "@react-email/components": "0.3.2",
+    "@stripe/agent-toolkit": "^0.7.8",
+    "@t3-oss/env-core": "catalog:",
+    "@t3-oss/env-nextjs": "catalog:",
+    "@taskly/email": "workspace:*",
+    "@taskly/utils": "workspace:*",
+    "@taskly/permissions": "workspace:*",
+    "@taskly/validators": "workspace:*",
+    "better-auth": "1.4.9",
+    "convex": "catalog:",
+    "convex-helpers": "0.1.113",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "resend": "^4.5.1",
+    "stripe": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@better-auth/cli": "1.4.9",
+    "@taskly/typescript-config": "workspace:*",
+    "@types/node": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "typescript": "catalog:"
+  }
+}

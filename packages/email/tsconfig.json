@@ -1,0 +1,13 @@
+{
+  "extends": "@taskly/typescript-config/react-library.json",
+  "compilerOptions": {
+    "baseUrl": "."
+  },
+  "include": [
+    "./*.ts",
+    "./*.tsx",
+    "./templates/**/*.ts",
+    "./templates/**/*.tsx"
+  ],
+  "exclude": ["node_modules"]
+}

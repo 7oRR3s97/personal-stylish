@@ -1,0 +1,38 @@
+{
+  "name": "taskly",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "build": "turbo build",
+    "start": "turbo start",
+    "dev": "turbo dev",
+    "test": "turbo test",
+    "analyze": "turbo analyze",
+    "check": "biome check",
+    "check:fix": "biome check --write",
+    "typecheck": "turbo typecheck",
+    "bump-deps": "npx npm-check-updates --deep -u",
+    "bump-ui": "npx shadcn@latest add --all --overwrite -c packages/ui",
+    "clean:internal": "turbo clean",
+    "clean": "git clean -xdf node_modules",
+    "backend:dev": "turbo backend:dev",
+    "backend:generate": "turbo backend:generate",
+    "backend:deploy": "turbo backend:deploy"
+  },
+  "devDependencies": {
+    "convex": "catalog:",
+    "@biomejs/biome": "2.2.2",
+    "@taskly/typescript-config": "workspace:*",
+    "@turbo/gen": "^2.5.3",
+    "@types/node": "catalog:",
+    "turbo": "^2.5.3",
+    "typescript": "^5.8.3",
+    "ultracite": "5.3.3",
+    "vitest": "catalog:"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "packageManager": "pnpm@10.11.0",
+  "type": "module"
+}

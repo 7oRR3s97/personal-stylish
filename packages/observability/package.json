@@ -1,0 +1,29 @@
+{
+  "name": "@taskly/observability",
+  "version": "0.0.0",
+  "private": true,
+  "exports": {
+    "./client": "./client.ts",
+    "./server": "./server.ts",
+    "./edge": "./edge.ts",
+    "./error": "./error.ts",
+    "./instrumentation": "./instrumentation.ts",
+    "./keys": "./keys.ts",
+    "./log": "./log.ts",
+    "./next-config": "./next-config.ts"
+  },
+  "scripts": {
+    "clean": "git clean -xdf .cache .turbo dist node_modules",
+    "typecheck": "tsc --noEmit --emitDeclarationOnly false"
+  },
+  "dependencies": {
+    "@sentry/nextjs": "10.29.0",
+    "@t3-oss/env-nextjs": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@taskly/typescript-config": "workspace:*",
+    "@types/node": "catalog:",
+    "typescript": "catalog:"
+  }
+}

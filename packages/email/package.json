@@ -1,0 +1,24 @@
+{
+  "name": "@taskly/email",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "clean": "git clean -xdf .cache .turbo dist node_modules",
+    "typecheck": "tsc --noEmit --emitDeclarationOnly false"
+  },
+  "dependencies": {
+    "@react-email/components": "1.0.8",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "react-email": "5.2.8",
+    "resend": "^6.9.2",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@taskly/typescript-config": "workspace:*",
+    "@types/node": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "typescript": "catalog:"
+  }
+}

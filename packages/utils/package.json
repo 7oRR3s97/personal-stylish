@@ -1,0 +1,21 @@
+{
+  "name": "@taskly/utils",
+  "version": "0.0.0",
+  "private": true,
+  "exports": {
+    ".": "./src/index.ts",
+    "./try-catch": "./src/try-catch.ts",
+    "./name": "./src/name.ts"
+  },
+  "scripts": {
+    "clean": "git clean -xdf .cache .turbo dist node_modules",
+    "typecheck": "tsc --noEmit --emitDeclarationOnly false"
+  },
+  "dependencies": {
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@taskly/typescript-config": "workspace:*",
+    "typescript": "catalog:"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "@taskly/analytics",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "clean": "git clean -xdf .cache .turbo dist node_modules",
+    "typecheck": "tsc --noEmit --emitDeclarationOnly false"
+  },
+  "dependencies": {
+    "@next/third-parties": "16.1.6",
+    "@t3-oss/env-nextjs": "catalog:",
+    "@vercel/analytics": "^1.6.1",
+    "posthog-js": "1.352.0",
+    "posthog-node": "^5.24.17",
+    "react": "catalog:",
+    "server-only": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@taskly/typescript-config": "workspace:*",
+    "@types/node": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:"
+  }
+}

@@ -1,0 +1,43 @@
+packages:
+  - apps/*
+  - packages/*
+  - tooling/*
+catalog:
+  convex: 1.32.0
+  tailwindcss: 4.1.7
+  typescript: 5.9.3
+  zod: 4.3.6
+  zod-form-data: 3.0.1
+  react-hook-form: 7.53.1
+  next: 16.1.6
+  react: 19.1.1
+  react-dom: 19.1.1
+  server-only: 0.0.1
+  stripe: ^18.1.1
+  vitest: 3.2.4
+  posthog-js: 1.352.0
+  posthog-node: ^5.24.17
+  flags: ^4.0.1
+  '@vercel/blob': ^1.1.1
+  '@sentry/nextjs': 10.29.0
+  '@convex-dev/better-auth': 0.10.10
+  '@next/bundle-analyzer': 16.1.6
+  '@types/react': 19.2.14
+  '@types/react-dom': 19.2.3
+  '@types/node': 24.10.1
+  '@t3-oss/env-core': ^0.13.4
+  '@t3-oss/env-nextjs': ^0.13.4
+onlyBuiltDependencies:
+  - '@prisma/client'
+  - '@sentry/cli'
+  - '@tailwindcss/oxide'
+  - '@vercel/speed-insights'
+  - better-sqlite3
+  - bufferutil
+  - core-js
+  - core-js-pure
+  - esbuild
+  - protobufjs
+  - sharp
+  - sqlite3
+  - utf-8-validate

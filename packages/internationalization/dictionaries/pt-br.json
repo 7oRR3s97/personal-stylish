@@ -1,0 +1,239 @@
+{
+  "signIn": {
+    "login": "Login",
+    "enterEmail": "Insira seu email para fazer login",
+    "email": "Email",
+    "emailPlaceholder": "m@email.com",
+    "password": "Senha",
+    "forgotPassword": "Esqueceu a senha?",
+    "signUp": "Cadastrar",
+    "loginWithGoogle": "Entrar com Google",
+    "noAccount": "Não tem uma conta?",
+    "name": "Nome",
+    "confirmPassword": "Confirmação de senha",
+    "registerWithGoogle": "Cadastrar com Google",
+    "twoFactorCode": "Código de autenticação",
+    "register": "Cadastrar",
+    "registerData": "Insira seus dados para se cadastrar",
+    "alreadyAccount": "Já tem uma conta?",
+    "errorPassword": "Senha incorreta",
+    "changePassword": "Alterar senha",
+    "resetPassword": "Altere sua senha",
+    "resetPasswordData": "Insira sua nova senha",
+    "sendResetEmail": "Enviar email de confirmação",
+    "insertResetEmail": "Insira o email para recuperação",
+    "verifyEmailCode": "Código de verificação",
+    "verifyEmailWithCode": "Insira o código de verificação enviado por email",
+    "verifyEmail": "Verificar email",
+    "resetPasswordCode": "Código de recuperação",
+    "invalidCredentials": "Credenciais inválidas",
+    "somethingWentWrong": "Algo deu errado"
+  },
+  "homePage": {
+    "title": "Bem-vindo ao nosso aplicativo",
+    "releaseSoonMessage": "Lançamento em breve"
+  },
+  "sidebar": {
+    "home": "Início",
+    "profile": "Perfil",
+    "logout": "Sair",
+    "billing": "Pagamento",
+    "settings": "Configurações",
+    "toogleNavigationMenu": "Abrir menu de navegação"
+  },
+  "bottomNav": {
+    "settings": "Configurações",
+    "home": "Início",
+    "spending": "Gastos",
+    "accounts": "Contas"
+  },
+  "accounts": {
+    "title": "Contas",
+    "subtitle": "Gerencie suas contas financeiras conectadas",
+    "totalAssets": "Total de Ativos",
+    "totalLiabilities": "Total de Passivos",
+    "netWorth": "Patrimônio Líquido",
+    "connectAccount": "Conectar Conta",
+    "showBalances": "Mostrar Saldos",
+    "hideBalances": "Ocultar Saldos",
+    "connected": "Conectado",
+    "disconnected": "Desconectado",
+    "balance": "Saldo",
+    "lastSync": "Última sincronização",
+    "never": "Nunca",
+    "viewTransactions": "Ver Transações",
+    "syncAccount": "Sincronizar Conta",
+    "editAccount": "Editar Conta",
+    "disconnect": "Desconectar",
+    "accountConnectedSuccess": "Conta conectada com sucesso",
+    "financialInstitutionNotFound": "Instituição financeira não encontrada",
+    "unknownError": "Erro desconhecido"
+  },
+  "spending": {
+    "title": "Análise de Gastos",
+    "subtitle": "Acompanhe suas despesas e padrões de gastos",
+    "totalSpending": "Total de Gastos",
+    "budgetRemaining": "Orçamento Restante",
+    "dailyAverage": "Média Diária",
+    "thisMonth": "Este Mês",
+    "export": "Exportar",
+    "monthlyBudgetProgress": "Progresso do Orçamento Mensal",
+    "progress": "Progresso",
+    "spendingByCategory": "Gastos por Categoria",
+    "topSpendingCategories": "Suas principais categorias de gastos este mês",
+    "recentTransactions": "Transações Recentes",
+    "latestSpendingActivity": "Sua atividade de gastos mais recente",
+    "viewAllTransactions": "Ver Todas as Transações",
+    "transactions": "transações",
+    "ofBudget": "% do orçamento",
+    "limit": "limite",
+    "pending": "Pendente",
+    "basedOnCurrentMonth": "Baseado no mês atual",
+    "budgetUsed": "% do orçamento usado",
+    "fromLastMonth": "do mês passado",
+    "budgetCloseToLimit": "⚠️ Você está perto do limite do orçamento",
+    "budgetOnTrack": "⚡ Você está no caminho certo, mas observe seus gastos",
+    "budgetDoing": "✅ Você está indo muito bem com seu orçamento"
+  },
+  "home": {
+    "goodMorning": "Bom dia",
+    "goodAfternoon": "Boa tarde",
+    "goodEvening": "Boa noite",
+    "greeting": "! 👋",
+    "financialOverview": "Aqui está sua visão financeira para hoje",
+    "totalNetWorth": "Patrimônio Líquido Total",
+    "recentTransactions": "Transações Recentes",
+    "latestFinancialActivity": "Sua atividade financeira mais recente",
+    "showBalances": "Mostrar Saldos",
+    "hideBalances": "Ocultar Saldos"
+  },
+  "common": {
+    "previous": "Anterior",
+    "next": "Próximo",
+    "complete": "Concluir",
+    "completed": "Concluído",
+    "uploadImage": "Faça o upload de uma imagem",
+    "pickDate": "Escolha uma data",
+    "male": "Masculino",
+    "female": "Feminino",
+    "year": "ano",
+    "month": "mês",
+    "selected": "selecionado",
+    "loading": "Carregando...",
+    "somethingWentWrong": "Algo deu errado",
+    "tryAgain": "Tentar novamente"
+  },
+  "billing": {
+    "monthly": "Mensal",
+    "yearly": "Anual",
+    "manage": "Gerenciar",
+    "subscribe": "Assinar",
+    "upgrade": "Upgrade",
+    "pricePlans": "Planos de assinatura",
+    "choosePlan": "Escolha o melhor plano para você."
+  },
+  "settings": {
+    "name": "Nome",
+    "namePlaceholder": "Ex: João",
+    "email": "Email",
+    "emailPlaceholder": "Ex: joao@email.com",
+    "TwoFactorEnabled": "Autenticação de dois fatores",
+    "twoFactorDescription": "Ative a autenticação de dois fatores para aumentar a segurança da sua conta",
+    "updateInfo": "Atualizar informações",
+    "changePassword": "Alterar senha",
+    "currentPassword": "Senha atual",
+    "newPassword": "Nova senha",
+    "profileSettings": "Configurações de perfil",
+    "editProfile": "Editar perfil",
+    "passwordChanged": "Senha alterada com sucesso",
+    "somethingWentWrong": "Algo deu errado"
+  },
+  "positions": {
+    "noFavorite": "Nenhuma posição favorita",
+    "noFavoriteDescription": "Você ainda não tem nenhuma posição favorita. Comece a explorar e salve posições que você ama!",
+    "noTodo": "Nenhuma posição a fazer",
+    "noTodoDescription": "Você ainda não tem nenhuma posição a fazer. Comece a explorar e salve posições que você ama!",
+    "noDone": "Nenhuma posição concluída",
+    "noDoneDescription": "Você ainda não tem nenhuma posição concluída. Comece a explorar e salve posições que você ama!",
+    "discoverPositions": "Descobrir novas posições",
+    "clearFilters": "Limpar filtros",
+    "randomSort": "Ordenar aleatoriamente",
+    "filters": "Filtros",
+    "applyFilters": "Aplicar filtros",
+    "noResultsFound": "Nenhum resultado encontrado",
+    "failedToUpdateFavoritePosition": "Falha ao atualizar posição favorita",
+    "failedToUpdateTodoPosition": "Falha ao atualizar posição a fazer",
+    "failedToUpdateDonePosition": "Falha ao atualizar posição concluída",
+    "unauthorizedFavoriteUpdate": "Você deve estar logado para atualizar uma posição favorita",
+    "unauthorizedTodoUpdate": "Você deve estar logado para atualizar uma posição a fazer",
+    "unauthorizedDoneUpdate": "Você deve estar logado para atualizar uma posição concluída"
+  },
+  "privacy": {
+    "title": "Política de Privacidade",
+    "introduction": {
+      "title": "Introdução",
+      "content": "Bem-vindo ao nosso aplicativo. Respeitamos sua privacidade e estamos comprometidos em proteger seus dados pessoais. Esta Política de Privacidade explica como coletamos, usamos e protegemos suas informações quando você utiliza nosso aplicativo.",
+      "ageRestriction": "Este aplicativo contém conteúdo adulto e é estritamente para usuários com 18 anos de idade ou mais. Ao usar este aplicativo, você confirma que tem pelo menos 18 anos de idade."
+    },
+    "dataCollection": {
+      "title": "Informações que Coletamos",
+      "content": "Coletamos vários tipos de informações de e sobre os usuários do nosso aplicativo, incluindo:",
+      "items": {
+        "accountInfo": "Informações da conta: Quando você se registra em nosso aplicativo usando o login do Google, coletamos informações como seu nome, endereço de e-mail e foto de perfil.",
+        "usage": "Dados de uso: Informações sobre como você interage com nosso aplicativo, incluindo recursos que você usa, conteúdo que visualiza e tempo gasto no aplicativo.",
+        "preferences": "Suas preferências e configurações dentro do aplicativo.",
+        "device": "Informações do dispositivo: Incluindo tipo de dispositivo, sistema operacional, identificadores únicos de dispositivo e informações de rede."
+      }
+    },
+    "googleLogin": {
+      "title": "Login com Google",
+      "content": "Nosso aplicativo usa o Google Sign-In para autenticação. Quando você escolhe fazer login usando sua conta do Google, recebemos informações do Google de acordo com as configurações da sua conta do Google.",
+      "dataAccess": "Acessamos apenas as informações que você autorizou o Google a compartilhar conosco, que normalmente incluem seu ID do Google, nome e endereço de e-mail."
+    },
+    "dataUse": {
+      "title": "Como Usamos Suas Informações",
+      "items": {
+        "service": "Para fornecer, manter e melhorar nossos serviços.",
+        "personalization": "Para personalizar sua experiência e entregar conteúdo relevante aos seus interesses.",
+        "improvement": "Para analisar padrões de uso e melhorar a funcionalidade do nosso aplicativo.",
+        "communication": "Para comunicar com você sobre atualizações, recursos ou solicitações de suporte."
+      }
+    },
+    "dataSharing": {
+      "title": "Compartilhamento de Suas Informações",
+      "content": "Não vendemos suas informações pessoais. Podemos compartilhar suas informações nas seguintes circunstâncias:",
+      "items": {
+        "serviceProviders": "Com provedores de serviços que realizam serviços em nosso nome (como hospedagem, análises, etc.).",
+        "legal": "Quando exigido por lei ou para proteger nossos direitos.",
+        "business": "Em conexão com uma transferência de negócios, como uma fusão ou aquisição."
+      }
+    },
+    "security": {
+      "title": "Segurança de Dados",
+      "content": "Implementamos medidas de segurança apropriadas para proteger suas informações pessoais. No entanto, nenhum método de transmissão pela internet ou armazenamento eletrônico é 100% seguro, e não podemos garantir segurança absoluta."
+    },
+    "userRights": {
+      "title": "Seus Direitos",
+      "content": "Dependendo da sua localização, você pode ter certos direitos em relação às suas informações pessoais, incluindo:",
+      "items": {
+        "access": "O direito de acessar as informações pessoais que mantemos sobre você.",
+        "correction": "O direito de solicitar a correção de informações imprecisas.",
+        "deletion": "O direito de solicitar a exclusão de suas informações.",
+        "objection": "O direito de se opor ao processamento de suas informações."
+      }
+    },
+    "cookies": {
+      "title": "Cookies e Tecnologias Similares",
+      "content": "Nosso aplicativo pode usar cookies e tecnologias de rastreamento similares para melhorar sua experiência, analisar o uso e auxiliar em nossos esforços de marketing."
+    },
+    "changes": {
+      "title": "Alterações nesta Política de Privacidade",
+      "content": "Podemos atualizar nossa Política de Privacidade de tempos em tempos. Notificaremos você sobre quaisquer alterações publicando a nova Política de Privacidade nesta página e atualizando a data de 'Última Atualização'."
+    },
+    "contact": {
+      "title": "Entre em Contato",
+      "content": "Se você tiver alguma dúvida sobre esta Política de Privacidade, entre em contato conosco através dos canais de suporte fornecidos no aplicativo."
+    },
+    "lastUpdated": "Última Atualização: {date}"
+  }
+}

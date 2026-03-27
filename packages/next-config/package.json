@@ -1,0 +1,20 @@
+{
+  "name": "@taskly/next-config",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "clean": "git clean -xdf .cache .turbo dist node_modules",
+    "typecheck": "tsc --noEmit --emitDeclarationOnly false"
+  },
+  "devDependencies": {
+    "@taskly/typescript-config": "workspace:*",
+    "next": "catalog:"
+  },
+  "dependencies": {
+    "@next/bundle-analyzer": "catalog:",
+    "@prisma/nextjs-monorepo-workaround-plugin": "^6.8.2",
+    "@t3-oss/env-core": "catalog:",
+    "@t3-oss/env-nextjs": "catalog:",
+    "zod": "catalog:"
+  }
+}

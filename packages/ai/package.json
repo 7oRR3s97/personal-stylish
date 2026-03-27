@@ -1,0 +1,26 @@
+{
+  "name": "@taskly/ai",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "clean": "git clean -xdf .cache .turbo dist node_modules",
+    "typecheck": "tsc --noEmit --emitDeclarationOnly false"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^3.0.30",
+    "@ai-sdk/provider": "^3.0.8",
+    "@ai-sdk/react": "^3.0.24",
+    "@t3-oss/env-nextjs": "catalog:",
+    "ai": "^6.0.97",
+    "react": "catalog:",
+    "react-markdown": "^10.1.0",
+    "tailwind-merge": "^3.3.0",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@taskly/typescript-config": "workspace:*",
+    "@types/node": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:"
+  }
+}
