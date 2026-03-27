@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@next/bundle-analyzer": "catalog:",
-    "@prisma/nextjs-monorepo-workaround-plugin": "^6.8.2",
+    "@prisma/nextjs-monorepo-workaround-plugin": "^7.5.0",
     "@t3-oss/env-core": "catalog:",
     "@t3-oss/env-nextjs": "catalog:",
     "zod": "catalog:"
